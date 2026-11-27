@@ -409,12 +409,14 @@ liveboard:
         - Vendor Name
         - Total Deal Size
         client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Vendor Name\",\"columnProperty\": {}},{\"columnId\": \"Total Deal Size\",\"columnProperty\": {}}]}"
       chart:
         type: ADVANCED_COLUMN
         chart_columns:
         - column_id: Total Deal Size
         - column_id: Vendor Name
         client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Vendor Name\",\"columnProperty\": {}},{\"columnId\": \"Total Deal Size\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"669cbfa7-e97d-48a9-9b34-28c5836a7cca\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Deal Size\"],\"isOpposite\": false}},{\"id\": \"81c4d66b-6c11-4744-94b7-d4d2c0a1c055\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Vendor Name\"]}}]}"
         custom_chart_config:
         - key: basic
           dimensions:
@@ -436,6 +438,10 @@ liveboard:
       display_mode: CHART_MODE
     viz_guid: b5f5561e-a785-4c81-878e-2a234182a984
   - id: Viz_10
+    viz_guid: 450d9b3f-94ae-4b43-a889-a2902ee86553
+    note_tile:
+      html_parsed_string: "<h1 class=\"theme-module__editor-h1\"><span style=\"white-space: pre-wrap;\">ThoughtSpot Information Board</span></h1><p class=\"theme-module__editor-paragraph\"><br></p><ol class=\"theme-module__editor-ol\"><li value=\"1\" class=\"theme-module__editor-list-item\"><a href=\"https://training.thoughtspot.com/\" target=\"_blank\" rel=\"noreferrer\" class=\"theme-module__editor-link\"><span style=\"white-space: pre-wrap;\">Click here</span></a><span style=\"white-space: pre-wrap;\"> to visit TS University Portal</span></li><li value=\"2\" class=\"theme-module__editor-list-item\"><a href=\"https://docs.thoughtspot.com/cloud/26.11.0.cl/keywords\" target=\"_blank\" rel=\"noreferrer\" class=\"theme-module__editor-link\"><span style=\"white-space: pre-wrap;\">Click here</span></a><span style=\"white-space: pre-wrap;\"> to visit TS Documentation</span></li></ol><p class=\"theme-module__editor-paragraph\"><br></p><p class=\"theme-module__editor-paragraph\"><br></p><div class=\"pinboard-note-tile-module__noteTileBg editor-module__bgNode\" style=\"background-color: revert-layer;\"></div>"
+  - id: Viz_11
     viz_guid: 77eb03b6-e332-4647-a68f-806d1e3070ec
     ai_tile:
       target_agent: insight_code_runner
@@ -487,11 +493,16 @@ liveboard:
     - name: 1. Retail Sales
       description: ""
       tiles:
-      - visualization_id: Viz_10
+      - visualization_id: Viz_11
         x: 4
         "y": 0
         height: 4
         width: 6
+      - visualization_id: Viz_10
+        x: 0
+        "y": 0
+        height: 4
+        width: 4
       - visualization_id: Viz_1
         x: 0
         "y": 4

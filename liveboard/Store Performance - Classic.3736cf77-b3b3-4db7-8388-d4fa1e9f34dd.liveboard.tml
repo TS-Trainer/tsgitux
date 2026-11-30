@@ -320,9 +320,9 @@ liveboard:
   - name: Age Group
     type: FILTER
   views:
-  - view_guid: 31103564-c343-4791-9b2c-cf5c2c7720e3
-    obj_id: EastRegionFood-31103564
-    name: East Region Food
+  - view_guid: 97783bd4-e51a-41fc-9fe1-992a75c95992
+    obj_id: JasonEastRegionFood-97783bd4
+    name: Jason East Region Food
     view_filters:
     - column:
       - Age Group

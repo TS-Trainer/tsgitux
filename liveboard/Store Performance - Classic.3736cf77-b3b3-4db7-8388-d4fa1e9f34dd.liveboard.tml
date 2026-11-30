@@ -320,8 +320,8 @@ liveboard:
   - name: Age Group
     type: FILTER
   views:
-  - view_guid: 16cc916c-e097-421e-8dda-5d36c1afe7a0
-    obj_id: EastRegionFood-16cc916c
+  - view_guid: 1a54d3a1-5735-46c0-8dfa-e5e081ed0a4a
+    obj_id: EastRegionFood-1a54d3a1
     name: East Region Food
     view_filters:
     - column:

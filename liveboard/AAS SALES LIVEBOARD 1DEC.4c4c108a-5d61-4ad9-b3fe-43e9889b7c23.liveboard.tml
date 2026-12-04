@@ -244,6 +244,7 @@ liveboard:
         - Department
         - Total Sales
         client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Department\",\"columnProperty\": {}},{\"columnId\": \"Total Sales\",\"columnProperty\": {}}]}"
       chart:
         type: ADVANCED_DONUT
         chart_columns:
@@ -327,6 +328,7 @@ liveboard:
         - Vendor State
         - Total Deal Size
         client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Vendor State\",\"columnProperty\": {}},{\"columnId\": \"Total Deal Size\",\"columnProperty\": {}}]}"
       chart:
         type: GEO_AREA
         chart_columns:
@@ -338,10 +340,15 @@ liveboard:
           "y":
           - Total Deal Size
         client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Total Deal Size\",\"columnProperty\": {}},{\"columnId\": \"Vendor State\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"1ee730bd-81fa-4ddb-af39-012474211980\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Deal Size\"],\"isOpposite\": false}},{\"id\": \"e3e4644f-788e-4eaf-8eec-1d02981e0100\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Vendor State\"]}}]}"
       display_mode: CHART_MODE
       dynamic_name: DIFFERENT SOURCE
     viz_guid: 35379ca4-cded-430c-98d3-57cd99da95fe
   - id: Viz_8
+    viz_guid: 02e41620-0855-4a19-8b29-becc1ade6643
+    note_tile:
+      html_parsed_string: "<h1 class=\"theme-module__editor-h1\"><span style=\"white-space: pre-wrap;\">Liveboard Notice Tile</span></h1><p class=\"theme-module__editor-paragraph\"><br></p><ol class=\"theme-module__editor-ol\"><li value=\"1\" class=\"theme-module__editor-list-item\"><a href=\"https://training.thoughtspot.com/\" target=\"_blank\" rel=\"noreferrer\" class=\"theme-module__editor-link\"><span style=\"white-space: pre-wrap;\">Click here</span></a><span style=\"white-space: pre-wrap;\"> to visit TS University</span></li></ol><div class=\"pinboard-note-tile-module__noteTileBg editor-module__bgNode\" style=\"background-color: revert-layer;\"></div>"
+  - id: Viz_9
     answer:
       name: Trellis by
       tables:
@@ -400,6 +407,12 @@ liveboard:
       display_mode: CHART_MODE
       dynamic_name: Trellis by
     viz_guid: b7a2c84e-06a9-4621-83ac-bb4e26f6cba3
+  - id: Viz_10
+    viz_guid: 8c35f78b-631c-4f8a-92c9-c546347f34eb
+    ai_tile:
+      target_agent: insight_code_runner
+      analysis_code: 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
+      template_id: text_long_form
   groups:
   - id: Group_1
     name: Group 1
@@ -446,6 +459,16 @@ liveboard:
     - name: 1. Retail Sales
       description: ""
       tiles:
+      - visualization_id: Viz_10
+        x: 0
+        "y": 0
+        height: 4
+        width: 12
+      - visualization_id: Viz_8
+        x: 0
+        "y": 4
+        height: 4
+        width: 6
       - visualization_id: Viz_6
         x: 6
         "y": 4
@@ -493,7 +516,7 @@ liveboard:
         "y": 0
         height: 5
         width: 6
-      - visualization_id: Viz_8
+      - visualization_id: Viz_9
         x: 6
         "y": 0
         height: 8
@@ -596,7 +619,7 @@ liveboard:
       style_properties:
       - name: tile_brand_color
         value: TBC_C
-    - object_id: Viz_8
+    - object_id: Viz_9
       style_properties:
       - name: tile_brand_color
         value: TBC_C

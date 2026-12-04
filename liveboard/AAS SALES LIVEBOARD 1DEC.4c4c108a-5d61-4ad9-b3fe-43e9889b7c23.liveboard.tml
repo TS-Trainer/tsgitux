@@ -342,10 +342,6 @@ liveboard:
       dynamic_name: DIFFERENT SOURCE
     viz_guid: 35379ca4-cded-430c-98d3-57cd99da95fe
   - id: Viz_8
-    viz_guid: 02e41620-0855-4a19-8b29-becc1ade6643
-    note_tile:
-      html_parsed_string: "<h1 class=\"theme-module__editor-h1\"><span style=\"white-space: pre-wrap;\">Liveboard Notice Tile</span></h1><p class=\"theme-module__editor-paragraph\"><br></p><ol class=\"theme-module__editor-ol\"><li value=\"1\" class=\"theme-module__editor-list-item\"><a href=\"https://training.thoughtspot.com/\" target=\"_blank\" rel=\"noreferrer\" class=\"theme-module__editor-link\"><span style=\"white-space: pre-wrap;\">Click here</span></a><span style=\"white-space: pre-wrap;\"> to visit TS University</span></li></ol><div class=\"pinboard-note-tile-module__noteTileBg editor-module__bgNode\" style=\"background-color: revert-layer;\"></div>"
-  - id: Viz_9
     answer:
       name: Trellis by
       tables:
@@ -404,7 +400,7 @@ liveboard:
       display_mode: CHART_MODE
       dynamic_name: Trellis by
     viz_guid: b7a2c84e-06a9-4621-83ac-bb4e26f6cba3
-  - id: Viz_10
+  - id: Viz_9
     viz_guid: 8c35f78b-631c-4f8a-92c9-c546347f34eb
     ai_tile:
       target_agent: insight_code_runner
@@ -456,16 +452,11 @@ liveboard:
     - name: 1. Retail Sales
       description: ""
       tiles:
-      - visualization_id: Viz_10
+      - visualization_id: Viz_9
         x: 0
         "y": 0
         height: 4
         width: 12
-      - visualization_id: Viz_8
-        x: 0
-        "y": 4
-        height: 4
-        width: 6
       - visualization_id: Viz_6
         x: 6
         "y": 4
@@ -513,7 +504,7 @@ liveboard:
         "y": 0
         height: 5
         width: 6
-      - visualization_id: Viz_9
+      - visualization_id: Viz_8
         x: 6
         "y": 0
         height: 8
@@ -556,9 +547,6 @@ liveboard:
       applicability:
         level: LIVEBOARD
     is_public: true
-    author:
-      username: user051
-      user_email: noone@thoughtspot.com
   - view_guid: 34ab5d01-534c-4a2a-81b8-db79ff823367
     obj_id: EASTREGIONVIEW-34ab5d01
     name: EAST REGION VIEW
@@ -590,9 +578,6 @@ liveboard:
       applicability:
         level: LIVEBOARD
     is_public: true
-    author:
-      username: user051
-      user_email: noone@thoughtspot.com
   style:
     style_properties:
     - name: lb_border_type
@@ -622,7 +607,7 @@ liveboard:
       style_properties:
       - name: tile_brand_color
         value: TBC_C
-    - object_id: Viz_9
+    - object_id: Viz_8
       style_properties:
       - name: tile_brand_color
         value: TBC_C

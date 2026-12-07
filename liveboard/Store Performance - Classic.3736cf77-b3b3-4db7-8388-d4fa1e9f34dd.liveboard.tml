@@ -252,15 +252,15 @@ liveboard:
     is_single_value: false
     display_name: ""
   - column:
-    - Store Region
-    oper: in
-    values:
-    - west
+    - Category
     is_mandatory: false
     is_single_value: false
     display_name: ""
   - column:
-    - Category
+    - Store Region
+    oper: in
+    values:
+    - west
     is_mandatory: false
     is_single_value: false
     display_name: ""
@@ -320,9 +320,9 @@ liveboard:
   - name: Age Group
     type: FILTER
   views:
-  - view_guid: d040d36a-8c9a-4b14-9580-2831ce95ee61
-    obj_id: eastregionfood-d040d36a
-    name: east region food
+  - view_guid: 305dde1d-13f0-4bc9-8c53-6ce981d442b7
+    obj_id: RVPview-305dde1d
+    name: RVP view
     view_filters:
     - column:
       - Age Group
@@ -335,18 +335,17 @@ liveboard:
       applicability:
         level: LIVEBOARD
     - column:
-      - Store Region
-      oper: in
-      values:
-      - west
-      - East
-      applicability:
-        level: LIVEBOARD
-    - column:
       - Category
       oper: in
       values:
       - Food
+      applicability:
+        level: LIVEBOARD
+    - column:
+      - Store Region
+      oper: in
+      values:
+      - east
       applicability:
         level: LIVEBOARD
     is_public: false

@@ -320,9 +320,9 @@ liveboard:
   - name: Age Group
     type: FILTER
   views:
-  - view_guid: 8d9545d2-01af-4da9-ac64-61156ad82822
-    obj_id: myfilter-TW-8d9545d2
-    name: my filter - TW
+  - view_guid: 5b3a2440-af5e-41e9-9675-52cfe544fd3f
+    obj_id: myfilter-5b3a2440
+    name: my filter
     view_filters:
     - column:
       - Age Group

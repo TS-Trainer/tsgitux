@@ -320,9 +320,9 @@ liveboard:
   - name: Age Group
     type: FILTER
   views:
-  - view_guid: 7feb45ee-d4e4-444b-89a9-a951fa05a301
-    obj_id: EastregionFood-User52-7feb45ee
-    name: East region Food - User52
+  - view_guid: 29d40269-cb16-44c9-9ada-581190aabe3c
+    obj_id: MyFilter-29d40269
+    name: My Filter
     view_filters:
     - column:
       - Age Group
@@ -336,15 +336,14 @@ liveboard:
         level: LIVEBOARD
     - column:
       - Category
-      oper: in
-      values:
-      - Food
+      oper: =
       applicability:
         level: LIVEBOARD
     - column:
       - Store Region
       oper: in
       values:
+      - west
       - East
       applicability:
         level: LIVEBOARD

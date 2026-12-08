@@ -320,9 +320,9 @@ liveboard:
   - name: Age Group
     type: FILTER
   views:
-  - view_guid: c27ccadb-942b-45f1-b493-48b5223dfc68
-    obj_id: myFilter-mk-c27ccadb
-    name: my Filter-mk
+  - view_guid: f9ba0df9-1434-4f6c-9917-61ecafe5648b
+    obj_id: myeastwestyuhei-otsuka-f9ba0df9
+    name: my east west yuhei-otsuka
     view_filters:
     - column:
       - Age Group

@@ -42,60 +42,6 @@ liveboard:
     viz_guid: 02260d7e-b204-44bb-9d34-482662a3d5ed
   - id: Viz_2
     answer:
-      name: Sales by Region
-      tables:
-      - id: Retail Sales - Classic
-        name: Retail Sales - Classic
-        fqn: 3bbeac16-a723-4886-9eba-c4779d07fd83
-      search_query: "[Sales] [Category] [Store Region]"
-      answer_columns:
-      - name: Category
-      - name: Store Region
-      - name: Total Sales
-      table:
-        table_columns:
-        - column_id: Category
-          show_headline: false
-        - column_id: Store Region
-          show_headline: false
-        - column_id: Total Sales
-          show_headline: false
-        ordered_column_ids:
-        - Category
-        - Store Region
-        - Total Sales
-        client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
-      chart:
-        type: ADVANCED_DONUT
-        chart_columns:
-        - column_id: Category
-        - column_id: Store Region
-        - column_id: Total Sales
-        client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Total Sales\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"51323a4f-083a-4bca-9fe3-979ed1e638af\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"e459895c-304c-4d68-9848-bd3424dc1b6b\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Store Region\",\"columnProperty\": {}},{\"columnId\": \"Category\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"7063bf37-cb29-4692-a08d-c1499d17f04e\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Sales\"],\"isOpposite\": false}},{\"id\": \"a02f77c4-c341-4295-93cd-914f66098c6d\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Category\"]}}]}"
-        custom_chart_config:
-        - key: basic
-          dimensions:
-          - key: x-axis
-            axes:
-            - type: FLAT
-              column: Store Region
-            mode: AXIS_DRIVEN
-          - key: y-axis
-            axes:
-            - type: FLAT
-              column: Total Sales
-            mode: AXIS_DRIVEN
-          - key: trellis-by
-            mode: AXIS_DRIVEN
-        custom_visual_props: "{\"clientState\":\"\",\"axisVisualProps\":{},\"columnVisualProps\":{\"Total Sales\":{\"donut-inner-radius\":100,\"donut-outer-radius\":500,\"gradient-legend-enabled\":false},\"Store Region\":{\"column-sort\":{},\"cartesian-color-map-section\":{\"cartesian-color-map\":{\"East\":\"#2E75F0\",\"Midwest\":\"#48D1E0\",\"South\":\"#FCC838\",\"Southwest\":\"#06BF7F\",\"West\":\"#8C62F5\"}}}},\"displayVisualProps\":{\"display\":{},\"trellis\":{\"trellis-title-show\":true,\"trellis-title-color\":\"#000000\",\"trellis-border-show\":false,\"trellis-border-color\":\"#000000\"},\"other\":{\"chart-background-color\":{\"backgroundColor\":\"#ffffff\",\"borderColor\":\"#ffffff\"},\"plotted-area-background-color\":{\"backgroundColor\":\"#ffffff\",\"borderColor\":\"#ffffff\"}}},\"dataLabelVisualProps\":{\"cartesian-data-labels\":{\"show-labels\":false},\"Total Sales\":{\"cartesian-data-labels\":{\"cartesian-data-labels-enable\":false}}},\"legendVisualProps\":{\"legend\":{\"show-legend\":true,\"legend-position\":\"Top\"}},\"tooltipVisualProps\":{\"global-tooltip\":{\"show-tooltip\":true,\"tooltipBackground\":{\"backgroundColor\":\"#1d232f\",\"borderColor\":\"#1d232f\",\"backgroundOpacity\":\"100\"},\"tooltip-column-name\":{\"size\":\"12\",\"color\":\"#ffffff\",\"style\":[]},\"tooltip-column-value\":{\"size\":\"12\",\"color\":\"#ffffff\",\"style\":[]}}},\"chartSettingsVersion\":\"1\"}"
-        viz_style: "{}"
-      display_mode: CHART_MODE
-      dynamic_name: Sales by Region
-    viz_guid: 20945269-2596-48b9-8159-0736d5dc12b5
-  - id: Viz_3
-    answer:
       name: Stacked Column Chart AAS
       tables:
       - id: Retail Sales - Classic
@@ -153,7 +99,7 @@ liveboard:
       display_mode: CHART_MODE
       dynamic_name: Stacked Column Chart AAS
     viz_guid: 0503e6ed-c600-4480-bdc2-d8c094b2dda3
-  - id: Viz_4
+  - id: Viz_3
     answer:
       name: Stacked Column Chart AAS
       tables:
@@ -212,7 +158,7 @@ liveboard:
       display_mode: TABLE_MODE
       dynamic_name: Stacked Column Chart AAS
     viz_guid: 6723595a-72b8-4e05-b1af-1be6ba63f9c7
-  - id: Viz_5
+  - id: Viz_4
     answer:
       name: Department Sales AAS
       tables:
@@ -276,7 +222,7 @@ liveboard:
       display_mode: CHART_MODE
       dynamic_name: Department Sales AAS
     viz_guid: 6de84e18-0f4a-4695-afcc-174ae7065fee
-  - id: Viz_6
+  - id: Viz_5
     answer:
       name: Sample Answer AAS
       tables:
@@ -327,7 +273,7 @@ liveboard:
       display_mode: CHART_MODE
       dynamic_name: Sample Answer AAS
     viz_guid: 51a673f0-f733-413e-b02b-c806d91ac326
-  - id: Viz_7
+  - id: Viz_6
     answer:
       name: Total Sales by Store Region
       tables:
@@ -363,7 +309,7 @@ liveboard:
         client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}},\"kpiDisplayProperties\": {\"showChange\": true,\"showChangeAs\": \"PERCENT\",\"changeInterpretation\": \"UPWARD_IS_GOOD\",\"linkChangeColorsWithAnomaly\": true,\"showAnalyseChangeCta\": true}},\"columnProperties\": [{\"columnId\": \"Store Region\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Total Sales\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"2e324e05-bb00-42d0-9054-afa36ffadcb9\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"d20b29b4-c54f-448a-9c6e-9f03601bdd56\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}}],\"axisProperties\": [{\"id\": \"de20c788-66c2-44ea-b5a6-761ae21a41d3\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Sales\"],\"isOpposite\": false}},{\"id\": \"b5a0fe68-e745-4a13-a41f-ae415397c74b\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Store Region\"]}}],\"systemMultiColorSeriesColors\": [{\"serieName\": \"Total Sales\",\"colorMap\": [{\"serieName\": \"Store Region\",\"color\": [\"#ffffb2\",\"#f75534\",\"#b10026\"]}]}]}"
       display_mode: CHART_MODE
     viz_guid: 7f1df1ae-3a03-4d76-a330-adca436e77a1
-  - id: Viz_8
+  - id: Viz_7
     answer:
       name: Total Sales by Store State
       tables:
@@ -399,7 +345,7 @@ liveboard:
         client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}},\"kpiDisplayProperties\": {\"showChange\": true,\"showChangeAs\": \"PERCENT\",\"changeInterpretation\": \"UPWARD_IS_GOOD\",\"linkChangeColorsWithAnomaly\": true,\"showAnalyseChangeCta\": true}},\"columnProperties\": [{\"columnId\": \"Store State\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Total Sales\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"5b77444b-e058-4656-b657-7b9990f381b8\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"55e19a36-9704-454a-ae97-037905b5d34f\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}}],\"axisProperties\": [{\"id\": \"95ca4a42-ad0b-4a98-8f98-26afe4b6b9c7\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Sales\"],\"isOpposite\": false}},{\"id\": \"5c7f9f6d-c181-4631-a0dd-9ff7c93b33ba\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Store State\"]}}],\"systemMultiColorSeriesColors\": [{\"serieName\": \"Total Sales\",\"colorMap\": [{\"serieName\": \"Store State\",\"color\": [\"#ffffb2\",\"#f75534\",\"#b10026\"]}]}]}"
       display_mode: CHART_MODE
     viz_guid: 81a5f37a-ec28-4096-96bb-b05fc5bb084e
-  - id: Viz_9
+  - id: Viz_8
     answer:
       name: Vendor Region Sales - Source 2
       tables:
@@ -436,11 +382,11 @@ liveboard:
       display_mode: CHART_MODE
       dynamic_name: Vendor Region Sales - Source 2
     viz_guid: b1c44d17-bfea-4427-b5d4-3eadd15056ca
-  - id: Viz_10
+  - id: Viz_9
     viz_guid: 3c51aae5-374d-438a-b091-ee62dd722de2
     note_tile:
       html_parsed_string: "<h1 class=\"theme-module__editor-h1\"><span style=\"white-space: pre-wrap;\">Important Resources:</span></h1><p class=\"theme-module__editor-paragraph\"><br></p><ol class=\"theme-module__editor-ol\"><li value=\"1\" class=\"theme-module__editor-list-item\"><a href=\"https://training.thoughtspot.com/\" target=\"_blank\" rel=\"noreferrer\" class=\"theme-module__editor-link\"><span style=\"white-space: pre-wrap;\">Click here</span></a><span style=\"white-space: pre-wrap;\"> for ThoughtSpot University</span></li><li value=\"2\" class=\"theme-module__editor-list-item\"><a href=\"https://docs.thoughtspot.com/cloud/26.12.0.cl/\" target=\"_blank\" rel=\"noreferrer\" class=\"theme-module__editor-link\"><span style=\"white-space: pre-wrap;\">Visit </span></a><span style=\"white-space: pre-wrap;\">ThoughtSpot Documentation</span></li></ol><p class=\"theme-module__editor-paragraph\"><br></p><p class=\"theme-module__editor-paragraph\"><br></p><div class=\"pinboard-note-tile-module__noteTileBg editor-module__bgNode\" style=\"background-color: revert-layer;\"></div>"
-  - id: Viz_11
+  - id: Viz_10
     answer:
       name: SpotIQ Answer
       tables:
@@ -504,7 +450,7 @@ liveboard:
       display_mode: CHART_MODE
       dynamic_name: SpotIQ Answer
     viz_guid: 8bb37f79-0bce-4f20-9a14-d0cb238b8c62
-  - id: Viz_12
+  - id: Viz_11
     viz_guid: e86455a6-cd95-4908-9cd9-5a1a5fcc97a3
     ai_tile:
       target_agent: insight_code_runner
@@ -514,8 +460,8 @@ liveboard:
   - id: Group_1
     name: 1. Geographical Sales Distribution
     visualizations:
-    - Viz_8
     - Viz_7
+    - Viz_6
     group_guid: 5da0205c-43a3-4897-8cdd-59f1a6a889aa
   filters:
   - column:
@@ -556,7 +502,7 @@ liveboard:
     - name: 1. Retail Sales
       description: ""
       tiles:
-      - visualization_id: Viz_12
+      - visualization_id: Viz_11
         x: 0
         "y": 0
         height: 4
@@ -567,26 +513,21 @@ liveboard:
         height: 4
         width: 3
       - visualization_id: Viz_2
-        x: 3
-        "y": 4
-        height: 4
-        width: 3
-      - visualization_id: Viz_3
         x: 0
         "y": 13
         height: 10
         width: 6
-      - visualization_id: Viz_4
+      - visualization_id: Viz_3
         x: 6
         "y": 13
         height: 5
         width: 6
-      - visualization_id: Viz_5
+      - visualization_id: Viz_4
         x: 6
         "y": 0
         height: 8
         width: 6
-      - visualization_id: Viz_6
+      - visualization_id: Viz_5
         x: 6
         "y": 8
         height: 5
@@ -600,30 +541,30 @@ liveboard:
       group_layouts:
       - id: Group_1
         tiles:
-        - visualization_id: Viz_8
-          x: 0
+        - visualization_id: Viz_6
+          x: 6
           "y": 0
           height: 8
           width: 6
         - visualization_id: Viz_7
-          x: 6
+          x: 0
           "y": 0
           height: 8
           width: 6
     - name: 2. Reporting Tab
       description: ""
       tiles:
-      - visualization_id: Viz_10
+      - visualization_id: Viz_9
         x: 0
         "y": 0
         height: 4
         width: 6
-      - visualization_id: Viz_9
+      - visualization_id: Viz_8
         x: 0
         "y": 4
         height: 5
         width: 6
-      - visualization_id: Viz_11
+      - visualization_id: Viz_10
         x: 6
         "y": 0
         height: 8
@@ -666,9 +607,6 @@ liveboard:
       applicability:
         level: LIVEBOARD
     is_public: true
-    author:
-      username: user051
-      user_email: noone@thoughtspot.com
   - view_guid: 06842cea-59af-4876-b791-0e394f42e711
     obj_id: WestFilter-06842cea
     name: West Filter
@@ -700,9 +638,6 @@ liveboard:
       applicability:
         level: LIVEBOARD
     is_public: true
-    author:
-      username: user051
-      user_email: noone@thoughtspot.com
   - view_guid: 0116361b-144f-42f5-8d60-70e6d3854194
     obj_id: NoFilter-0116361b
     name: No Filter
@@ -738,9 +673,6 @@ liveboard:
       applicability:
         level: LIVEBOARD
     is_public: false
-    author:
-      username: user051
-      user_email: noone@thoughtspot.com
   style:
     style_properties:
     - name: lb_border_type
